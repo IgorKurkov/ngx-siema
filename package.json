@@ -48,7 +48,7 @@
     "karma-jasmine-html-reporter": "0.2.2",
     "protractor": "^6.0.0",
     "rimraf": "2.6.1",
-    "rollup": "0.43.0",
+    "rollup": "2.80.0",
     "rxjs": "^6.3.3",
     "siema": "1.4.6",
     "ts-node": "3.0.6",
